@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FFFFFF">
-<meta name="build" content="2026-12-05 pulldown-studio-01">
+<meta name="build" content="2026-12-23 pulldown-studio-02">
 <title>철거하다 (pull down) — 주거 아파트 · 상가 내부철거</title>
 <meta name="description" content="인테리어 스튜디오 15년차 대표가 현장 마감을 보는 눈으로, 다음 공정을 생각하며 철거합니다. 주거 아파트 내부철거와 상가 철거, 원상복구. 서울·경기·인천.">
 <meta property="og:title" content="철거하다 (pull down) — 주거 아파트 · 상가 내부철거">
@@ -14,6 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pulldown.kr/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <style>
   :root{
     --white:#FFFFFF;
@@ -44,7 +45,7 @@
     margin:0;
     background:var(--white);
     color:var(--ink);
-    font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo',system-ui,-apple-system,sans-serif;
+    font-family:'Pretendard Variable','Pretendard','Noto Sans KR','Apple SD Gothic Neo',system-ui,-apple-system,sans-serif;
     font-weight:400;
     font-size:16px;
     line-height:1.7;
@@ -295,7 +296,7 @@
   @keyframes cue{0%{transform:translateX(-100%)}55%{transform:translateX(0)}100%{transform:translateX(100%)}}
 
   /* ---------- highlights ---------- */
-  .highlights{padding:clamp(34px,4.6vw,52px) 0;background:var(--stone);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line)}
+  .highlights{padding:clamp(34px,4.6vw,52px) 0;background:var(--white);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line)}
   .hl-grid{
     display:grid;grid-template-columns:1fr 1fr;gap:0;
   }
@@ -773,6 +774,102 @@
     .hl-ko{font-size:13.5px}
     .filter-count{display:none}
   }
+
+  /* ---------- 2026-12 개선 ---------- */
+  .sec-title{font-size:clamp(25px,3.5vw,40px);font-weight:600;letter-spacing:-0.03em;text-transform:none;line-height:1.36;text-wrap:balance}
+  .sec-ko{color:var(--muted);font-size:clamp(15px,1.7vw,18px)}
+  .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:none}
+  .hero h1{font-size:clamp(33px,5.6vw,66px);font-weight:600;line-height:1.24;letter-spacing:-0.035em}
+  .hero-eyebrow{font-size:13px!important;letter-spacing:.02em!important;text-transform:none}
+  .hero-sub{font-size:clamp(15px,1.6vw,17px)!important;line-height:1.75;color:#fff}
+  .hero-actions .pill{height:54px;font-size:15px;font-weight:600}
+  .hero-actions .pill--taupe{background:#fff;color:var(--ink)}
+  .hero-actions .pill--taupe:hover{background:var(--stone-deep)}
+  .hl-en{display:none}
+  .hl-ko{font-size:16px!important;font-weight:600}
+  .hl-desc{font-size:13.5px}
+  .cap p,.step p,.faq-a p,.philo-text{font-size:15px}
+  .step h3{font-size:17px}
+  .faq-q{font-size:16px}
+  .faq-group-label{font-size:13px;letter-spacing:0;text-transform:none}
+  .pcard-tag{font-size:12px;letter-spacing:0}
+  .pcard-title{font-size:17px}
+  .pcard-meta{font-size:13.5px}
+  .filter-btn{height:44px;font-size:14px;letter-spacing:0}
+
+  .worry{margin-top:clamp(30px,4vw,54px);display:grid;gap:14px}
+  .worry-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(22px,2.8vw,34px)}
+  .worry-q{margin:0;font-size:clamp(18px,2vw,22px);font-weight:600;letter-spacing:-0.025em;line-height:1.45}
+  .worry-a{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:15px;line-height:1.75;color:var(--muted)}
+  .worry-a b{display:block;margin-bottom:4px;color:var(--ink);font-weight:600}
+  @media (min-width:720px){.worry{grid-template-columns:1fr 1fr;gap:20px}}
+
+  .pcard.is-more{display:none}
+  .more-row{margin-top:clamp(30px,4vw,48px);text-align:center}
+  .more-row[hidden]{display:none}
+  .more-row .pill{height:52px;font-size:15px}
+
+  .contact .sec-desc{color:rgba(255,255,255,.78);font-size:15.5px}
+  .contact .eyebrow,.contact-note,.cta-list .cl-label,.form-card .fc-sub,.field .helper,.consent,.form-privacy,.result-hint,.result-foot button,.result-foot span{color:rgba(255,255,255,.72)}
+  .contact-note,.form-card .fc-sub,.field .helper,.form-privacy,.result-hint{font-size:13.5px}
+  .cta-list .cl-label{font-size:13px;letter-spacing:0;text-transform:none}
+  .cta-list .cl-value{font-size:20px;font-weight:600}
+  .form-card{border-radius:14px}
+  .form-card h3{font-size:20px;font-weight:600;letter-spacing:-0.02em}
+  .field label{font-size:14px;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.86)}
+  .field input,.field select,.field textarea{font-size:16px;min-height:50px;border-radius:8px;border-color:rgba(255,255,255,.28)}
+  .field input::placeholder,.field textarea::placeholder{color:rgba(255,255,255,.5)}
+  .field .err{font-size:13px}
+  .f-chip{height:36px;padding:0 14px;font-size:13.5px;color:rgba(255,255,255,.82)}
+  .consent{font-size:13px}
+  .consent input{width:20px;height:20px;margin-top:1px}
+  .more-fields summary{cursor:pointer;padding:12px 0;font-size:14.5px;color:rgba(255,255,255,.86);text-decoration:underline;text-underline-offset:4px}
+  .more-fields .field + .field{margin-top:14px}
+  .form-actions .pill{height:56px;font-size:16px;font-weight:600}
+  .result-pre{font-size:15px}
+  .result-actions .pill{height:52px;font-size:15px}
+  .result-actions .pill--sms{background:#fff;color:var(--ink);grid-column:1/-1}
+  .result-actions .pill--copy{background:transparent;border-color:rgba(255,255,255,.4);color:#fff;grid-column:auto!important}
+  @media (min-width:720px){.result-actions{grid-template-columns:repeat(3,1fr)}}
+  @media (hover:hover) and (pointer:fine){.result-actions .pill--sms,.sms-hint{display:none}}
+  .footer-brand p,.fcol h4,.footer-bottom{color:rgba(255,255,255,.66)}
+  .footer-brand p{font-size:13.5px}
+  .fcol h4{font-size:13px;letter-spacing:0;text-transform:none}
+  .footer-bottom{font-size:12.5px}
+  .fixed-cta .pill{height:50px;font-size:15px;font-weight:600}
+  .nav a{font-size:14.5px;letter-spacing:-0.01em}
+  .header-cta{font-size:14px;letter-spacing:0}
+
+  .hero{background:#1b1c1e}
+  .hero-media{left:auto;right:0;width:100%}
+  .hero-media img{object-position:67% top;animation:none}
+  .hero::after{background:linear-gradient(180deg,rgba(14,14,15,.45) 0%,rgba(14,14,15,0) 22%,rgba(14,14,15,0) 42%,rgba(14,14,15,.82) 68%,rgba(14,14,15,.94) 100%)}
+  .hero-inner{padding-bottom:clamp(30px,5vw,84px)}
+  .hero-name{display:block;margin-top:10px;font-size:14px;color:rgba(255,255,255,.8)}
+  @media (min-width:900px){
+    .hero{justify-content:center}
+    .hero-media{width:auto;aspect-ratio:1040/1121;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
+    .hero::after{background:linear-gradient(180deg,rgba(14,14,15,.5) 0%,rgba(14,14,15,0) 20%)}
+    .hero-inner{text-align:left;padding-top:clamp(110px,14vh,160px)}
+    .hero h1,.hero-sub{margin-left:0;margin-right:0}
+    .hero-eyebrow,.hero-actions{justify-content:flex-start}
+    .hero-eyebrow::before,.hero-eyebrow::after{display:none}
+  }
+  .philo-media{aspect-ratio:auto!important;background:none}
+  .philo-media img{height:auto;aspect-ratio:3/4}
+  figcaption{margin-top:10px;font-size:13.5px;color:var(--muted)}
+  .works{margin-top:clamp(48px,6vw,88px);display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}
+  .works-text{grid-column:1/-1}
+  .works h3{margin:0;font-size:clamp(20px,2.3vw,27px);font-weight:600;letter-spacing:-0.025em;line-height:1.4}
+  .works p{margin:12px 0 0;font-size:15px;color:var(--muted);max-width:30em}
+  .works figure{margin:0}
+  .works img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+  @media (min-width:1000px){.works{grid-template-columns:1.2fr 1fr 1fr;gap:clamp(24px,3vw,44px);align-items:end}.works-text{grid-column:auto;align-self:center}}
+  .biz{margin-top:clamp(28px,4vw,40px);padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:4px 18px;font-style:normal;font-size:13px;line-height:1.8;color:rgba(255,255,255,.72)}
+  .biz + .footer-bottom{margin-top:14px;padding-top:0;border-top:0}
+  .philo-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px}
+  @media (max-width:899.98px){.hero-eyebrow{display:none}}
+  @media (min-width:900px){.hero-area{display:none}}
 </style>
 </head>
 <body>
@@ -784,9 +881,9 @@
       <span class="brand-sub">pull down</span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#about">ABOUT</a>
-      <a href="#process">PROCESS</a>
-      <a href="#portfolio">PORTFOLIO</a>
+      <a href="#about">왜 철거하다</a>
+      <a href="#process">진행 순서</a>
+      <a href="#portfolio">시공 사례</a>
     </nav>
     <a class="pill header-cta" href="#contact">견적문의</a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="메뉴 열기">
@@ -816,23 +913,20 @@
   <!-- HERO -->
   <section class="hero" aria-label="철거하다 pull down">
     <div class="hero-media">
-      <img src="hero.jpg" alt="철거를 마친 아파트 내부. 콘크리트 벽과 보가 드러난 공간에 보양재가 가지런히 쌓여 있고, 창으로 자연광이 들어옵니다." fetchpriority="high">
+      <img src="owner.jpg" width="1040" height="1121" alt="검은 벽 앞에 선 철거하다 김현중 대표" fetchpriority="high">
     </div>
     <div class="hero-inner">
-      <p class="hero-eyebrow">Interior Demolition · Seoul</p>
-      <h1>Next Process<br><span class="h1-dim">Starts Here</span></h1>
+      <p class="hero-eyebrow">서울 · 경기 · 인천 아파트 · 상가 철거</p>
+      <h1>마감을 아는 사람이<br>철거합니다</h1>
       <p class="hero-sub">
-        인테리어 스튜디오 운영경력 15년차 대표가 현장 마감을 보는 눈으로<br class="br-desk">
-        다음 공정을 생각하며 철거합니다.
+        인테리어 스튜디오를 15년 운영한 대표가 직접 실측하고,<br class="br-desk">
+        다음 공정이 바로 이어지도록 비워 드립니다.
+        <span class="hero-name">대표 김현중<span class="hero-area"> · 서울 · 경기 · 인천</span></span>
       </p>
       <div class="hero-actions">
-        <a class="pill pill--taupe" href="#contact">무료 견적 문의</a>
-        <a class="pill pill--outline" href="#portfolio">시공 사례 보기</a>
+        <a class="pill pill--taupe" href="#contact">무료 견적 받기</a>
+        <a class="pill pill--outline" href="tel:010-2040-1109">전화 상담 010-2040-1109</a>
       </div>
-    </div>
-    <div class="hero-foot">
-      <span class="hf-left">Apartment &amp; Commercial · Seoul Metropolitan Area</span>
-      <span class="scroll-cue"><i></i>Scroll</span>
     </div>
   </section>
 
@@ -842,7 +936,7 @@
       <div class="hl-grid">
         <div class="hl">
           <span class="hl-en">15+ Years</span>
-          <span class="hl-ko">15년차 스튜디오 운영</span>
+          <span class="hl-ko">인테리어 15년</span>
           <span class="hl-desc">인테리어 스튜디오를 15년 운영해 온 대표가 직접 봅니다.</span>
         </div>
         <div class="hl">
@@ -864,14 +958,41 @@
     </div>
   </section>
 
+  <!-- WORRIES -->
+  <section class="sec sec--stone" id="worry" aria-labelledby="worry-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="sec-title" id="worry-title">철거 맡기기 전, 이런 점이 걱정되시죠</h2>
+      </div>
+      <div class="worry">
+        <div class="worry-item reveal">
+          <h3 class="worry-q">견적보다 금액이 늘어나면 어떡하죠?</h3>
+          <p class="worry-a"><b>항목별 단가표로 먼저 확인합니다</b>현장을 실측한 뒤 철거, 반출, 폐기물 처리비를 나눠 적어 드립니다. 계단 반출처럼 비용이 더 드는 조건도 견적에 미리 반영합니다.</p>
+        </div>
+        <div class="worry-item reveal">
+          <h3 class="worry-q">막 부수다가 벽이나 배관이 상하면요?</h3>
+          <p class="worry-a"><b>남길 것부터 정하고 시작합니다</b>구조를 확인해 비내력 벽체만 걷어내고, 미장면과 모서리를 살립니다. 다음에 들어올 목공, 설비, 마감까지 생각해 범위를 정합니다.</p>
+        </div>
+        <div class="worry-item reveal">
+          <h3 class="worry-q">소음 때문에 이웃 민원이 걱정돼요.</h3>
+          <p class="worry-a"><b>공사 전에 먼저 알립니다</b>관리사무소 신고와 이웃 공지문을 저희가 준비합니다. 타격 작업은 평일 09:00–17:00에 하고, 민원이 생기면 담당자가 직접 찾아가 설명합니다.</p>
+        </div>
+        <div class="worry-item reveal">
+          <h3 class="worry-q">폐기물은 제대로 처리되나요?</h3>
+          <p class="worry-a"><b>처리 확인서를 드립니다</b>허가받은 업체로 반출하고 처리 확인서 사본을 전달합니다. 마지막 날 먼지까지 쓸어낸 상태로 인계합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- PORTFOLIO -->
   <section class="sec" id="portfolio" aria-labelledby="portfolio-title">
     <div class="wrap">
       <div class="sec-head sec-head--split reveal">
         <div>
-          <p class="eyebrow">Portfolio</p>
-          <h2 class="sec-title" id="portfolio-title">Selected Projects</h2>
-          <p class="sec-ko">비운 자리에, 다음 공정이 시작됩니다.</p>
+          <p class="eyebrow">시공 사례</p>
+          <h2 class="sec-title" id="portfolio-title">비운 자리에, 다음 공정이 시작됩니다</h2>
+          
         </div>
         <p class="sec-desc" style="margin-bottom:4px">
           아파트 내부철거 8건, 상가 철거 8건. 공정과 날짜별 작업일지를
@@ -883,10 +1004,10 @@
         <button class="filter-btn" data-filter="all" aria-pressed="true">전체 <span class="fcount">16</span></button>
         <button class="filter-btn" data-filter="apt" aria-pressed="false">아파트 <span class="fcount">8</span></button>
         <button class="filter-btn" data-filter="shop" aria-pressed="false">상가 <span class="fcount">8</span></button>
-        <span class="filter-count" id="pcount">16 Projects</span>
       </div>
 
       <div class="pgrid" id="pgrid"></div>
+      <div class="more-row" id="more-row"><button class="pill pill--ghost" type="button" id="more-btn">시공 사례 더 보기</button></div>
     </div>
   </section>
 
@@ -894,9 +1015,9 @@
   <section class="sec sec--stone" id="service" aria-labelledby="service-title">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="eyebrow">Core Capabilities</p>
-        <h2 class="sec-title" id="service-title">Why Pull Down</h2>
-        <p class="sec-ko">철거하는 사람이 마감을 알면, 남기는 것과 걷어내는 것이 달라집니다.</p>
+        <p class="eyebrow">왜 철거하다</p>
+        <h2 class="sec-title" id="service-title">마감을 알면, 남기는 것과 걷어내는 것이 달라집니다</h2>
+        
       </div>
 
       <div class="caps">
@@ -920,7 +1041,7 @@
             </svg>
           </div>
           <h3>보양 및 안전 관리</h3>
-          <p>공용부와 엘리베이터 보양부터 시작합니다. 소음·분진 작업 시간을 관리사무소와 합의하고 이웃 공지문을 준비하며, 현장 인원 안전 점검과 영업배상책임보험으로 만약의 사고에 대비합니다.</p>
+          <p>공용부와 엘리베이터 보양부터 시작합니다. 소음·분진 작업 시간을 관리사무소와 합의하고 이웃 공지문을 준비하며, 현장 인원 안전 점검을 마친 뒤 작업합니다.</p>
         </div>
         <div class="cap reveal">
           <div class="cap-top">
@@ -945,10 +1066,11 @@
     <div class="wrap">
       <div class="philo-grid">
         <figure class="philo-media reveal" style="margin:0">
-          <img src="philosophy.jpg" alt="거친 콘크리트 벽과 고운 미장면, 오크 몰딩이 만나는 모서리에 낮은 햇빛이 지나갑니다." loading="lazy">
+          <img src="owner-site.jpg" width="1200" height="1600" alt="작업복 차림으로 실내 현장에 서 있는 김현중 대표" loading="lazy">
+          <figcaption>인테리어 현장에서, 김현중 대표</figcaption>
         </figure>
         <div class="philo-body reveal">
-          <p class="eyebrow">Brand Philosophy</p>
+          <p class="eyebrow">대표의 기준</p>
           <h2 class="sec-title" id="about-title" style="font-size:0;height:0;margin:0;overflow:hidden">Brand Philosophy</h2>
           <blockquote class="quote serif">
             <span class="qmark">“</span>현장 마감을 아는 사람이 철거해야<br>
@@ -960,11 +1082,19 @@
             시공이 편한 상태로 넘깁니다. 같은 철거라도 결과가 달라지는 이유입니다.
           </p>
           <div class="philo-stats">
-            <div class="philo-stat"><b>15</b><span>년 스튜디오 운영</span></div>
+            <div class="philo-stat"><b>15</b><span>년 인테리어 스튜디오 운영</span></div>
             <div class="philo-stat"><b>1:1</b><span>대표 직접 상담</span></div>
-            <div class="philo-stat"><b>Seoul</b><span>서울 · 경기 · 인천</span></div>
+            <div class="philo-stat"><b>수도권</b><span>서울 · 경기 · 인천</span></div>
           </div>
         </div>
+      </div>
+      <div class="works reveal">
+        <div class="works-text">
+          <h3>철거 다음에 올 작업을 압니다</h3>
+          <p>벽 속 배관과 욕실 방수처럼 철거 뒤에 이어지는 작업을 알기에, 어디까지 걷어내고 무엇을 남길지 먼저 정합니다.</p>
+        </div>
+        <figure><img src="work-pipe.jpg" width="1200" height="1600" alt="콘크리트 벽에 레이저 수평선을 맞춰 고정한 수전 배관" loading="lazy"><figcaption>수전 배관 위치 맞추기</figcaption></figure>
+        <figure><img src="work-waterproof.jpg" width="1200" height="1600" alt="바닥과 벽 아래쪽에 파란 방수제를 바른 욕실" loading="lazy"><figcaption>욕실 방수</figcaption></figure>
       </div>
     </div>
   </section>
@@ -973,9 +1103,9 @@
   <section class="sec sec--stone" id="process" aria-labelledby="process-title">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="eyebrow">How We Work</p>
-        <h2 class="sec-title" id="process-title">Five Steps, One Standard</h2>
-        <p class="sec-ko">상담에서 인계까지, 같은 기준으로 이어집니다.</p>
+        <p class="eyebrow">진행 순서</p>
+        <h2 class="sec-title" id="process-title">상담에서 인계까지, 다섯 단계로 진행합니다</h2>
+        
       </div>
       <div class="steps">
         <div class="step reveal">
@@ -1011,9 +1141,9 @@
   <section class="sec" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="eyebrow">FAQ</p>
-        <h2 class="sec-title" id="faq-title">Answers Before You Ask</h2>
-        <p class="sec-ko">상담 전에 가장 많이 받는 질문들.</p>
+        <p class="eyebrow">자주 묻는 질문</p>
+        <h2 class="sec-title" id="faq-title">상담 전에 가장 많이 받는 질문</h2>
+        
       </div>
 
       <p class="faq-group-label reveal">사전 안내</p>
@@ -1090,7 +1220,7 @@
               <span class="q-ic" aria-hidden="true"></span>
             </button>
           </h3>
-          <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><div><p>아파트 25–34평 내부철거는 보통 <b>8–12일</b>, 상가 20–40평은 <b>5–8일</b> 정도입니다. 벽체 철거량과 반출 동선에 따라 달라지며, 견적서에 일정표를 함께 드립니다.</p></div></div>
+          <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><div><p>아파트 25–34평 내부철거는 보통 <b>1–3일</b>, 상가 20–40평은 <b>1–2일</b> 정도입니다. 벽체 철거량과 반출 동선에 따라 달라지며, 견적서에 일정표를 함께 드립니다.</p></div></div>
         </div>
         <div class="faq-item">
           <h3 style="margin:0">
@@ -1100,7 +1230,7 @@
               <span class="q-ic" aria-hidden="true"></span>
             </button>
           </h3>
-          <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8"><div><p>저희가 진행합니다. 공사 계획서, 보험 증명서, 폐기물 처리 계획을 준비해 신고하고, 승인 일정에 맞춰 착공일을 조정합니다.</p></div></div>
+          <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8"><div><p>저희가 진행합니다. 공사 계획서와 폐기물 처리 계획을 준비해 신고하고, 승인 일정에 맞춰 착공일을 조정합니다.</p></div></div>
         </div>
         <div class="faq-item">
           <h3 style="margin:0">
@@ -1141,18 +1271,18 @@
     <div class="wrap">
       <div class="contact-grid">
         <div class="contact-left reveal">
-          <p class="eyebrow">Contact</p>
-          <h2 class="sec-title" id="contact-title">Let's Clear the Way</h2>
-          <p class="sec-ko">철거 견적은 실측에서 시작합니다.</p>
+          <p class="eyebrow">견적 문의</p>
+          <h2 class="sec-title" id="contact-title">지역과 평수만 알려주세요</h2>
+          <p class="sec-ko">서울·수도권 방문 실측은 무료입니다.</p>
           <p class="sec-desc">
-            공간 유형과 면적, 지역만 알려주셔도 대략적인 범위를 안내해 드립니다.
-            정확한 금액은 방문 실측 후 항목별 단가표로 확정합니다.
+            먼저 대략적인 범위를 안내해 드리고, 정확한 금액은 방문 실측 후
+            항목별 단가표로 확정합니다.
           </p>
           <ul class="cta-list">
             <li>
               <a href="tel:010-2040-1109">
                 <span>
-                  <span class="cl-label">Phone</span>
+                  <span class="cl-label">전화 상담</span>
                   <span class="cl-value">010.2040.1109</span>
                 </span>
                 <svg class="cl-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H5.5M12 4v6.5" stroke="currentColor" stroke-width="1.1"/></svg>
@@ -1161,7 +1291,7 @@
             <li>
               <a href="https://open.kakao.com/o/stuC9VZi">
                 <span>
-                  <span class="cl-label">KakaoTalk</span>
+                  <span class="cl-label">카카오톡</span>
                   <span class="cl-value">오픈채팅으로 문의하기</span>
                 </span>
                 <svg class="cl-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H5.5M12 4v6.5" stroke="currentColor" stroke-width="1.1"/></svg>
@@ -1173,24 +1303,10 @@
 
         <div class="form-card reveal">
           <div id="form-wrap">
-            <h3>견적 문의서 작성</h3>
-            <p class="fc-sub">작성한 내용은 이 기기에만 저장됩니다. 버튼을 누르면 정리된 내용을 복사하거나 카카오톡·전화로 바로 보내실 수 있습니다.</p>
+            <h3>무료 견적 문의</h3>
+            <p class="fc-sub">세 칸만 채우면 문의 내용이 정리됩니다. 문자나 카카오톡으로 보내 주세요.</p>
             <form id="inquiry" novalidate>
               <div class="form-grid">
-                <div class="field">
-                  <label for="f-space">공간 유형</label>
-                  <select id="f-space" name="space">
-                    <option value="아파트 내부철거">아파트 내부철거</option>
-                    <option value="상가 철거">상가 철거</option>
-                    <option value="사무실 · 기타">사무실 · 기타</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="f-pyeong">평수</label>
-                  <input id="f-pyeong" name="pyeong" type="number" inputmode="decimal" min="1" max="2000" step="1" placeholder="예: 32">
-                  <p class="helper" id="sqm-helper">평수를 입력하면 ㎡로 환산해 드립니다.</p>
-                  <p class="err">면적을 숫자로 입력해 주세요.</p>
-                </div>
                 <div class="field field--full">
                   <label for="f-place">지역</label>
                   <input id="f-place" name="place" type="text" autocomplete="address-level2" placeholder="예: 성동구 성수동">
@@ -1203,8 +1319,10 @@
                   <p class="err">지역을 입력해 주세요. (예: 성동구 성수동)</p>
                 </div>
                 <div class="field">
-                  <label for="f-date">희망 날짜</label>
-                  <input id="f-date" name="date" type="date">
+                  <label for="f-pyeong">평수</label>
+                  <input id="f-pyeong" name="pyeong" type="number" inputmode="decimal" min="1" max="2000" step="1" placeholder="예: 32">
+                  <p class="helper" id="sqm-helper">평수를 입력하면 ㎡로 환산해 드립니다.</p>
+                  <p class="err">면적을 숫자로 입력해 주세요.</p>
                 </div>
                 <div class="field">
                   <label for="f-contact">연락처</label>
@@ -1212,26 +1330,42 @@
                   <p class="err">연락 가능한 전화번호를 입력해 주세요.</p>
                 </div>
                 <div class="field field--full">
+                  <label for="f-space">공간 유형</label>
+                  <select id="f-space" name="space">
+                    <option value="아파트 내부철거">아파트 내부철거</option>
+                    <option value="상가 철거">상가 철거</option>
+                    <option value="사무실 · 기타">사무실 · 기타</option>
+                  </select>
+                </div>
+                <details class="more-fields field--full">
+                  <summary>희망 날짜와 요청 사항도 적을게요 (선택)</summary>
+                <div class="field">
+                  <label for="f-date">희망 날짜</label>
+                  <input id="f-date" name="date" type="date">
+                </div>
+                <div class="field field--full">
                   <label for="f-memo">문의 내용</label>
                   <textarea id="f-memo" name="memo" rows="4" placeholder="예: 올수리 전 전체 철거, 주방·욕실 2개, 붙박이장 철거 포함 / 엘리베이터 사용 가능"></textarea>
                 </div>
+                </details>
                 <div class="consent field--full" id="consent-wrap">
                   <input type="checkbox" id="f-consent" name="consent">
-                  <label for="f-consent" style="letter-spacing:0;text-transform:none;font-size:11.5px;color:inherit;margin:0">문의 응대를 위해 이름·연락처·현장 정보를 수집·이용하는 데 동의합니다. 상담 종료 후 6개월간 보관 후 파기합니다.</label>
+                  <label for="f-consent" style="letter-spacing:0;text-transform:none;font-size:11.5px;color:inherit;margin:0">문의 응대를 위해 연락처·현장 정보를 수집·이용하는 데 동의합니다. 상담 종료 후 6개월간 보관 후 파기합니다.</label>
                 </div>
               </div>
               <div class="form-actions">
-                <button class="pill" type="submit" id="submit-btn">견적 문의 내용 정리하기</button>
-                <p class="form-privacy">전송은 직접 하시는 단계입니다. 버튼을 누르기 전까지 어디에도 보내지 않습니다.</p>
+                <button class="pill" type="submit" id="submit-btn">문의 내용 만들기</button>
+                <p class="form-privacy">작성한 내용은 이 기기에만 저장되며, 직접 보내기 전에는 전송되지 않습니다.</p>
               </div>
             </form>
           </div>
 
           <div class="result" id="result" hidden aria-live="polite">
-            <div class="result-head"><span class="dot"></span><h3>문의 내용이 정리되었습니다</h3></div>
+            <div class="result-head"><span class="dot"></span><h3>아직 전송 전입니다. 아래에서 보내 주세요</h3></div>
             <pre class="result-pre" id="result-pre"></pre>
-            <p class="result-hint">내용을 복사해 카카오톡이나 문자로 보내 주세요. 전화 상담도 가능합니다.</p>
+            <p class="result-hint"><span class="sms-hint">문자는 내용이 자동으로 채워집니다. </span>카카오톡은 내용이 복사되니 채팅창에 붙여넣어 주세요.</p>
             <div class="result-actions">
+              <a class="pill pill--sms" href="sms:010-2040-1109" id="sms-btn">문자로 보내기</a>
               <button class="pill pill--copy" type="button" id="copy-btn">내용 복사하기</button>
               <a class="pill pill--kakao" href="https://open.kakao.com/o/stuC9VZi" id="kakao-btn">카카오톡으로 보내기</a>
               <a class="pill pill--line" href="tel:010-2040-1109" id="call-btn">전화하기</a>
@@ -1260,14 +1394,14 @@
       </div>
       <div class="footer-cols">
         <div class="fcol">
-          <h4>Contact</h4>
+          <h4>문의</h4>
           <a href="tel:010-2040-1109">010.2040.1109</a>
           <a href="https://open.kakao.com/o/stuC9VZi">카카오톡 오픈채팅</a>
           <span>09:00 – 19:00</span>
           <span>일요일 · 공휴일 휴무</span>
         </div>
         <div class="fcol">
-          <h4>Service</h4>
+          <h4>서비스</h4>
           <a href="#portfolio">아파트 내부철거</a>
           <a href="#portfolio">상가 철거</a>
           <a href="#contact">원상복구</a>
@@ -1275,6 +1409,9 @@
         </div>
       </div>
     </div>
+    <address class="biz">
+      <span>상호 철거하다 (Pull Down)</span><span>대표 김현중</span><span>사업자등록번호 271-16-02810</span><span>서울특별시 강남구 논현로2길 61, 103호 (개포동)</span>
+    </address>
     <div class="footer-bottom">
       <span>ⓒ 2026 철거하다 (pull down). All rights reserved.</span>
       <span>서울 · 경기 · 인천</span>
@@ -1284,7 +1421,7 @@
 
 <div class="fixed-cta">
   <a class="pill pill--ghost" href="tel:010-2040-1109">전화</a>
-  <a class="pill pill--dark" href="#contact">무료 견적 문의</a>
+  <a class="pill pill--dark" href="#contact">무료 견적 받기</a>
 </div>
 
 <!-- DRAWER -->
@@ -1301,10 +1438,10 @@
         <h3 class="drawer-title" id="drawer-title"></h3>
         <p class="drawer-sub" id="drawer-sub"></p>
         <dl class="meta-grid">
-          <div><dt>Space</dt><dd id="drawer-space">—</dd></div>
-          <div><dt>Area</dt><dd id="drawer-area">—</dd></div>
-          <div><dt>Period</dt><dd id="drawer-period">—</dd></div>
-          <div><dt>Done</dt><dd id="drawer-done">—</dd></div>
+          <div><dt>공간</dt><dd id="drawer-space">—</dd></div>
+          <div><dt>면적</dt><dd id="drawer-area">—</dd></div>
+          <div><dt>기간</dt><dd id="drawer-period">—</dd></div>
+          <div><dt>완료</dt><dd id="drawer-done">—</dd></div>
         </dl>
         <div class="drawer-sec">
           <h4>개요</h4>
@@ -1355,7 +1492,7 @@ var CASES = [
       { name: '반출 · 인계', note: '5톤 2회 반출, 먼지 제거 후 타일 업체와 함께 인계' }
     ],
     logs: [
-      { date: '11.03', title: '사전 답사 · 신고', body: '관리사무소에 공사 계획서와 보험 증명서를 제출하고 반출 시간을 오전으로 협의했습니다.' },
+      { date: '11.03', title: '사전 답사 · 신고', body: '관리사무소에 공사 계획서를 제출하고 반출 시간을 오전으로 협의했습니다.' },
       { date: '11.05', title: '보양', body: '엘리베이터와 복도 바닥을 보양하고 세대 현관에 분진 방지 비닐을 설치했습니다.' },
       { date: '11.07', title: '주방 · 욕실 해체', body: '급수 밸브를 차단하고 기구를 해체한 뒤 배관 위치를 사진으로 남겼습니다.' },
       { date: '11.10', title: '마감 · 천장 철거', body: '우물천장을 걷어내며 전선을 정리하고, 다음 도장을 위해 벽체 모서리를 살려 두었습니다.' },
@@ -1495,7 +1632,7 @@ var CASES = [
       { name: '정리 · 인계', note: '미장면 정리, 먼지 제거, 최종 청소 후 인계 사진 촬영' }
     ],
     logs: [
-      { date: '11.04', title: '사전 답사 · 신고', body: '관리사무소에 공사 계획서와 보험 증명서를 제출하고 반출 시간을 협의했습니다.' },
+      { date: '11.04', title: '사전 답사 · 신고', body: '관리사무소에 공사 계획서를 제출하고 반출 시간을 협의했습니다.' },
       { date: '11.06', title: '보양 완료', body: '엘리베이터 보양, 복도 바닥 합판 보호, 세대 현관 분진 방지 비닐을 설치했습니다.' },
       { date: '11.07', title: '주방 · 욕실 해체', body: '급수 밸브 차단 후 기구를 해체하고 배관 마감을 정리했습니다.' },
       { date: '11.09', title: '벽체 철거', body: '구조 도면과 현장 확인 후 비내력 벽체 3개소를 철거했습니다.' },
@@ -1816,7 +1953,6 @@ var CASES = [
 
   /* ---------------- projects ---------------- */
   var grid = $("#pgrid");
-  var countEl = $("#pcount");
 
   function catOf(c){ return c.type === "apt" ? "아파트" : "상가"; }
 
@@ -1847,6 +1983,13 @@ var CASES = [
     });
     grid.innerHTML = html;
   }
+  /* 아파트와 상가를 번갈아 보여줍니다 */
+  (function(){
+    var a = CASES.filter(function(c){ return c.type === "apt"; });
+    var b = CASES.filter(function(c){ return c.type !== "apt"; });
+    CASES = [];
+    while(a.length || b.length){ if(a.length) CASES.push(a.shift()); if(b.length) CASES.push(b.shift()); }
+  })();
   buildCards();
 
   grid.addEventListener("click", function(e){
@@ -1855,19 +1998,32 @@ var CASES = [
     openDrawer(btn.getAttribute("data-id"));
   });
 
+  var LIMIT = 6, curFilter = "all", expanded = false;
+  function applyFilter(){
+    var total = 0;
+    $$(".pcard", grid).forEach(function(card){
+      var ok = (curFilter === "all" || card.getAttribute("data-cat") === curFilter);
+      if(ok) total++;
+      card.classList.toggle("is-hidden", !ok);
+      card.classList.toggle("is-more", ok && !expanded && total > LIMIT);
+    });
+    var rest = total - LIMIT;
+    $("#more-row").hidden = expanded || rest <= 0;
+    $("#more-btn").textContent = "시공 사례 " + rest + "건 더 보기";
+  }
   $$(".filter-btn").forEach(function(b){
     b.addEventListener("click", function(){
-      var f = b.getAttribute("data-filter");
+      curFilter = b.getAttribute("data-filter"); expanded = false;
       $$(".filter-btn").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-      var shown = 0;
-      $$(".pcard", grid).forEach(function(card){
-        var ok = (f === "all" || card.getAttribute("data-cat") === f);
-        card.classList.toggle("is-hidden", !ok);
-        if(ok) shown++;
-      });
-      countEl.textContent = shown + (shown === 1 ? " Project" : " Projects");
+      applyFilter();
     });
   });
+  $("#more-btn").addEventListener("click", function(){
+    var firstNew = $(".pcard.is-more .pcard-btn", grid);
+    expanded = true; applyFilter();
+    if(firstNew) firstNew.focus({preventScroll:true});
+  });
+  applyFilter();
 
   /* ---------------- drawer ---------------- */
   var drawer = $("#drawer");
@@ -1883,7 +2039,7 @@ var CASES = [
     img.alt = p.alt;
     img.style.objectPosition = p.pos || "center";
 
-    $("#drawer-cat").textContent = (p.type === "apt" ? "Residential" : "Commercial") + " · " + p.tag;
+    $("#drawer-cat").textContent = p.tag;
     $("#drawer-title").textContent = p.title;
     $("#drawer-sub").textContent = p.location;
     $("#drawer-space").textContent = catOf(p);
@@ -2033,6 +2189,7 @@ var CASES = [
 
   function showResult(d){
     resultPre.textContent = summaryText(d);
+    $("#sms-btn").href = "sms:010-2040-1109?&body=" + encodeURIComponent(summaryText(d));
     formWrap.hidden = true;
     result.hidden = false;
   }
@@ -2058,7 +2215,7 @@ var CASES = [
     var pyeongEl = $("#f-pyeong"), placeEl = $("#f-place"), contactEl = $("#f-contact");
     var consentEl = $("#f-consent");
 
-    [pyeongEl, placeEl, contactEl].forEach(function(el){
+    [placeEl, pyeongEl, contactEl].forEach(function(el){
       var f = el.closest(".field");
       var empty = !el.value.trim();
       f.classList.toggle("has-error", empty);
@@ -2117,7 +2274,7 @@ var CASES = [
     if(d){ d.done = false; writeSaved(d); fillForm(d); }
     result.hidden = true;
     formWrap.hidden = false;
-    $("#f-pyeong").focus();
+    $("#f-place").focus();
   });
 
   $("#copy-btn").addEventListener("click", function(){
@@ -2131,6 +2288,11 @@ var CASES = [
         navigator.clipboard.writeText(text).then(function(){ btn.textContent = "복사되었습니다"; },
           function(){ /* 화면이 허락하지 않으면 선택된 내용을 길게 눌러 복사 */ });
       }catch(e){}
+    }
+  });
+  $("#kakao-btn").addEventListener("click", function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(resultPre.textContent).catch(function(){});
     }
   });
   function selectSummary(){
